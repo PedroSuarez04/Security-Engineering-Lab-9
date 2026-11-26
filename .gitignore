@@ -1,0 +1,7 @@
+.fast-agent/
+.venv/
+__pycache__/
+.env
+.env.*
+*.pyc
+.pytest_cache/
